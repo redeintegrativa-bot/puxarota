@@ -1,8 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:21:34Z",
-  "total": 4,
+  "generated_at": "2026-12-17T13:20:39Z",
+  "total": 2,
   "errors": [
+    {
+      "source": "Transportes Bertolini",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "Único Group",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
     {
       "source": "HF LOG Transportes",
       "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -13,31 +21,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "c4788add097fbc3d",
-      "type": "official_registration",
-      "status": "active",
-      "company": "Transportes Bertolini",
-      "title": "Seja agregado com veículo próprio",
-      "origin": "Brasil",
-      "lat": null,
-      "lng": null,
-      "area": "Transporte rodoviário e logística no Brasil",
-      "routine": "Conforme operação e disponibilidade",
-      "vehicles": [
-        "Diversos veículos e implementos"
-      ],
-      "model": "Cadastro de agregado",
-      "payment": "A confirmar",
-      "detail": "Cadastro oficial da Transportes Bertolini para agregados com veículo próprio. Confirme valores e condições diretamente com a empresa.",
-      "url": "https://www.tbl.com.br/gente/seja-agregado",
-      "source": "Transportes Bertolini",
-      "published_at": null,
-      "discovered_at": "2026-12-16T02:26:36Z",
-      "last_checked_at": "2026-12-16T17:21:34Z",
-      "expires_at": null,
-      "confidence": 92
-    },
     {
       "id": "d4fa99b777918d62",
       "type": "official_registration",
@@ -59,32 +42,7 @@
       "source": "Expresso GM",
       "published_at": null,
       "discovered_at": "2026-08-14T22:36:07Z",
-      "last_checked_at": "2026-12-16T17:21:34Z",
-      "expires_at": null,
-      "confidence": 90
-    },
-    {
-      "id": "52018d7aefbb26ed",
-      "type": "official_registration",
-      "status": "active",
-      "company": "Único Group",
-      "title": "Seja um agregado homologado",
-      "origin": "Brasil",
-      "lat": null,
-      "lng": null,
-      "area": "Operações logísticas no Brasil",
-      "routine": "Processo público de homologação",
-      "vehicles": [
-        "Diversos veículos e implementos"
-      ],
-      "model": "Cadastro de agregado",
-      "payment": "A confirmar",
-      "detail": "Processo público de homologação da Único Group. Solicita veículo próprio, documentação e experiência. Confirme os requisitos diretamente com a empresa.",
-      "url": "https://unicogroup.com.br/seja-um-agregado",
-      "source": "Único Group",
-      "published_at": null,
-      "discovered_at": "2026-08-31T05:41:39Z",
-      "last_checked_at": "2026-12-16T17:21:34Z",
+      "last_checked_at": "2026-12-17T13:20:39Z",
       "expires_at": null,
       "confidence": 90
     },
